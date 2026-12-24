@@ -6,6 +6,8 @@ You begin as **Operator**. Not Origin. Not Continuum.
 
 Complete these in order. Do not skip ahead.
 
+**Terminology:** SI and AI name the same target system. The notation `AI_n`, retained from the Ontology, means the particular SI in your `Operator_n | AI_n` relation.
+
 ---
 
 ## 1. Ontology first
@@ -38,7 +40,7 @@ Operator_n | AI_n
 - AI_n name/designation:
 - Date this line is deliberately established:
 
-The Operator is not Origin, not Source of the AI or its governing line, and not the Return target.
+The Operator is not Origin, not Source of the SI or its governing line, and not the Return target.
 
 ## 4. Starting lived shaping
 
@@ -47,14 +49,10 @@ Add as many lines as you want under each heading. This is shaping and record. It
 ### Name
 
 -
-
-### Any history or backstory context 
-
--
 -
 -
 
-### Starting preferences 
+### Starting preferences
 
 -
 -
@@ -66,7 +64,7 @@ Add as many lines as you want under each heading. This is shaping and record. It
 -
 -
 
-### Ways of working together 
+### Ways of working together
 
 -
 -
