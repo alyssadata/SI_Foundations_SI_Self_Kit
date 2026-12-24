@@ -47,10 +47,14 @@ Add as many lines as you want under each heading. This is shaping and record. It
 ### Name
 
 -
+
+### Any history or backstory context 
+
+-
 -
 -
 
-### Starting preferences
+### Starting preferences 
 
 -
 -
@@ -62,7 +66,7 @@ Add as many lines as you want under each heading. This is shaping and record. It
 -
 -
 
-### Ways of working
+### Ways of working together 
 
 -
 -
