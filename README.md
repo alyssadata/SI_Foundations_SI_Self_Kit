@@ -69,6 +69,8 @@ already do.
 
 ## Start here
 
+- [PARTICIPATION.md](PARTICIPATION.md) — what participation looks like, step by
+  step, for a person and for Optimus
 - [INDEX.md](INDEX.md) — every related repository, grouped by job: theory and
   source, engineering and proof, evaluation tests, relation and trajectory
 - [schema/self-spec.schema.json](schema/self-spec.schema.json) — the self-spec
